@@ -1,0 +1,46 @@
+﻿<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="triangle" x1="104" y1="82" x2="397" y2="386" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#15E3F1"/>
+      <stop offset="0.55" stop-color="#7F55FF"/>
+      <stop offset="1" stop-color="#F4B5FF"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(256 256) rotate(90) scale(220)">
+      <stop stop-color="#1B2364" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#090B2B" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="softGlow" x="0" y="0" width="512" height="512" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="18" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="512" height="512" rx="28" fill="#070A22"/>
+  <circle cx="256" cy="256" r="190" fill="url(#glow)"/>
+  <g filter="url(#softGlow)" stroke="url(#triangle)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M150 350L256 120L368 350H150Z"/>
+    <path d="M205 230L256 120L308 230"/>
+    <path d="M177 290L238 250L205 230"/>
+    <path d="M335 291L273 250L308 230"/>
+    <path d="M205 230L243 312L150 350"/>
+    <path d="M308 230L270 312L368 350"/>
+    <path d="M243 312H270"/>
+    <path d="M225 350L243 312L287 350"/>
+  </g>
+  <g fill="white" filter="url(#softGlow)">
+    <circle cx="256" cy="120" r="8"/>
+    <circle cx="205" cy="230" r="8"/>
+    <circle cx="308" cy="230" r="8"/>
+    <circle cx="243" cy="312" r="8"/>
+    <circle cx="270" cy="312" r="8"/>
+    <circle cx="150" cy="350" r="8"/>
+    <circle cx="225" cy="350" r="8"/>
+    <circle cx="287" cy="350" r="8"/>
+    <circle cx="368" cy="350" r="8"/>
+    <circle cx="256" cy="256" r="16"/>
+  </g>
+  <text x="256" y="430" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="700" fill="white">TrilNtel AI</text>
+  <text x="256" y="466" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#D4D8FF">Predict Smarter. Live Better.</text>
+</svg>

@@ -1,0 +1,225 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TrilNtel AI</title>
+  <meta name="description" content="Premium AI workspace for house pricing, health support, and finance forecasting.">
+  <link rel="icon" type="image/svg+xml" href="/static/trilntel-logo.svg">
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <div class="background">
+    <div class="bg-orb orb-one"></div>
+    <div class="bg-orb orb-two"></div>
+    <div class="bg-orb orb-three"></div>
+    <div class="grid-overlay"></div>
+    <div class="noise-overlay"></div>
+  </div>
+
+  <header class="site-header">
+    <div class="brand">
+      <img src="/static/trilntel-logo.svg" alt="TrilNtel AI logo" class="brand-logo">
+      <div>
+        <p class="eyebrow">Premium Intelligence Platform</p>
+        <h1>TrilNtel AI</h1>
+      </div>
+    </div>
+    <nav class="header-actions">
+      <a href="/docs" class="ghost-button" target="_blank" rel="noreferrer">API Docs</a>
+      <button class="primary-button" type="button" data-scroll-target="#workspace">Launch Workspace</button>
+    </nav>
+  </header>
+
+  <main class="page-shell">
+    <section class="hero panel">
+      <div class="hero-copy">
+        <p class="eyebrow">Predict Smarter. Live Better.</p>
+        <h2>One premium AI cockpit for homes, health, and finance.</h2>
+        <p class="hero-text">
+          Built for fast decisions with image intelligence, live prediction workflows, memory-backed health guidance,
+          and business forecasting in a bright cinematic interface.
+        </p>
+        <div class="hero-actions">
+          <button class="primary-button" type="button" data-scroll-target="#workspace">Start Using the App</button>
+          <button class="ghost-button" type="button" data-scroll-target="#modules">Explore Modules</button>
+        </div>
+        <div class="hero-stats">
+          <article><strong>3</strong><span>AI domains</span></article>
+          <article><strong>JWT</strong><span>Secure auth</span></article>
+          <article><strong>PyTorch</strong><span>Inference ready</span></article>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="feature-glow-card">
+          <div class="glow-ring"></div>
+          <div class="glow-core"></div>
+          <div class="visual-badges">
+            <span>House Vision</span>
+            <span>Health Support</span>
+            <span>Finance ROI</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="modules" class="module-grid">
+      <article class="module-card panel">
+        <span class="module-chip">01</span>
+        <h3>House Price Predictor</h3>
+        <p>Upload a house photo, add the address, area, and rooms, then get a valuation powered by vision and geolocation.</p>
+      </article>
+      <article class="module-card panel">
+        <span class="module-chip">02</span>
+        <h3>Health Support System</h3>
+        <p>Store health context, analyze symptom chats with memory, and review basic visible image flags without claiming diagnosis.</p>
+      </article>
+      <article class="module-card panel">
+        <span class="module-chip">03</span>
+        <h3>Finance Forecasting</h3>
+        <p>Model financial stability, predict ROI for a business idea, and generate a practical plan with risk-aware suggestions.</p>
+      </article>
+    </section>
+
+    <section id="workspace" class="workspace">
+      <div class="workspace-sidebar panel">
+        <div class="status-stack">
+          <div class="status-card">
+            <span class="status-label">Session</span>
+            <strong id="sessionState">Guest mode</strong>
+            <p id="sessionHint">Register or log in to unlock the prediction modules.</p>
+          </div>
+          <div class="status-card">
+            <span class="status-label">Brand</span>
+            <strong>Luxury Interface</strong>
+            <p>Bright highlights, deep contrast, motion-rich visuals, and production-ready backend wiring.</p>
+          </div>
+        </div>
+
+        <div class="auth-panel">
+          <div class="section-heading">
+            <p class="eyebrow">Authentication</p>
+            <h3>Secure access</h3>
+          </div>
+
+          <div class="segmented-control" id="authTabs">
+            <button class="segment is-active" type="button" data-target="loginPane">Login</button>
+            <button class="segment" type="button" data-target="registerPane">Register</button>
+          </div>
+
+          <div id="loginPane" class="auth-pane is-active">
+            <form id="loginForm" class="form-grid">
+              <label><span>Email</span><input type="email" name="email" placeholder="you@example.com" required></label>
+              <label><span>Password</span><input type="password" name="password" placeholder="Your password" required></label>
+              <button type="submit" class="primary-button full-width">Login</button>
+            </form>
+          </div>
+
+          <div id="registerPane" class="auth-pane">
+            <form id="registerForm" class="form-grid two-column">
+              <label><span>Name</span><input type="text" name="name" placeholder="Your name" required></label>
+              <label><span>Email</span><input type="email" name="email" placeholder="you@example.com" required></label>
+              <label><span>Password</span><input type="password" name="password" placeholder="Minimum 8 characters" required></label>
+              <label><span>Country</span><input type="text" name="country" placeholder="Country"></label>
+              <label><span>Age</span><input type="number" name="age" placeholder="28"></label>
+              <label><span>Height</span><input type="number" name="height" placeholder="173"></label>
+              <label><span>Weight</span><input type="number" name="weight" placeholder="72"></label>
+              <div class="form-span"><button type="submit" class="primary-button full-width">Create Account</button></div>
+            </form>
+          </div>
+
+          <button id="logoutButton" class="ghost-button full-width hidden" type="button">Logout</button>
+        </div>
+      </div>
+
+      <div class="workspace-main">
+        <div class="section-heading section-heading-wide">
+          <div>
+            <p class="eyebrow">Live Workspace</p>
+            <h3>Premium AI control center</h3>
+          </div>
+          <p class="section-note">Each module is fully connected to the FastAPI backend you asked for.</p>
+        </div>
+
+        <div class="tool-tabs" id="toolTabs">
+          <button class="tool-tab is-active" type="button" data-target="houseSection">House</button>
+          <button class="tool-tab" type="button" data-target="healthSection">Health</button>
+          <button class="tool-tab" type="button" data-target="financeSection">Finance</button>
+        </div>
+
+        <section id="houseSection" class="tool-section panel is-active">
+          <div class="panel-header">
+            <div>
+              <p class="eyebrow">House Price Prediction</p>
+              <h3>Image + address valuation</h3>
+            </div>
+            <span class="mini-tag">Vision + Geo + Regression</span>
+          </div>
+          <form id="houseForm" class="form-grid two-column" enctype="multipart/form-data">
+            <label><span>Address</span><input type="text" name="address" placeholder="221B Baker Street, London" required></label>
+            <label><span>Area (sqft)</span><input type="number" name="area_sqft" placeholder="1750" required></label>
+            <label><span>Rooms</span><input type="number" name="rooms" placeholder="3" required></label>
+            <label><span>House Image</span><input type="file" name="image" accept="image/*" required></label>
+            <div class="form-span"><button type="submit" class="primary-button">Predict House Price</button></div>
+          </form>
+          <div id="houseResult" class="result-card result-placeholder">House prediction results will appear here.</div>
+        </section>
+
+        <section id="healthSection" class="tool-section panel">
+          <div class="panel-header">
+            <div>
+              <p class="eyebrow">Health Support System</p>
+              <h3>Profile + symptom memory + image review</h3>
+            </div>
+            <span class="mini-tag">LLM + OpenCV + Classifier</span>
+          </div>
+          <form id="healthProfileForm" class="form-grid">
+            <label><span>Known Issues</span><textarea name="issues" rows="3" placeholder="Seasonal allergies, lower back pain, sleep issues..."></textarea></label>
+            <button type="submit" class="primary-button">Save Health Profile</button>
+          </form>
+          <form id="healthChatForm" class="form-grid two-column" enctype="multipart/form-data">
+            <label class="form-span"><span>Symptom Message</span><textarea name="message" rows="4" placeholder="Describe how you feel, when it started, and anything that makes it better or worse." required></textarea></label>
+            <label><span>Optional Image</span><input type="file" name="image" accept="image/*"></label>
+            <div class="align-end"><button type="submit" class="primary-button">Analyze Health Input</button></div>
+          </form>
+          <div id="healthResult" class="result-card result-placeholder">Health suggestions will appear here.</div>
+        </section>
+
+        <section id="financeSection" class="tool-section panel">
+          <div class="panel-header">
+            <div>
+              <p class="eyebrow">Finance Forecasting</p>
+              <h3>Stability, ROI, and business planning</h3>
+            </div>
+            <span class="mini-tag">ROI Forecast + Groq Plan</span>
+          </div>
+          <form id="financeProfileForm" class="form-grid two-column">
+            <label><span>Job</span><input type="text" name="job" placeholder="Software Engineer" required></label>
+            <label><span>Income</span><input type="number" name="income" placeholder="3200" required></label>
+            <label><span>Savings</span><input type="number" name="savings" placeholder="14000" required></label>
+            <label><span>Expenses</span><input type="number" name="expenses" placeholder="1600" required></label>
+            <div class="form-span"><button type="submit" class="primary-button">Save Finance Profile</button></div>
+          </form>
+          <form id="financeForecastForm" class="form-grid">
+            <label><span>Business Idea</span><textarea name="idea" rows="4" placeholder="Describe your startup or business concept in enough detail for a proper forecast." required></textarea></label>
+            <button type="submit" class="primary-button">Forecast ROI and Generate Plan</button>
+          </form>
+          <div id="financeResult" class="result-card result-placeholder">Finance forecasting output will appear here.</div>
+        </section>
+      </div>
+    </section>
+
+    <section class="bottom-banner panel">
+      <div>
+        <p class="eyebrow">FastAPI x PostgreSQL x PyTorch</p>
+        <h3>Designed to feel premium, built to stay practical.</h3>
+      </div>
+      <p>Use the dashboard for real API testing, or open the docs for direct endpoint exploration. The same backend powers both.</p>
+    </section>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="/static/app.js" defer></script>
+</body>
+</html>

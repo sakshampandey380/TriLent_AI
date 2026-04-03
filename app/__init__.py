@@ -1,0 +1,1 @@
+"""TrilNtel AI application package."""
